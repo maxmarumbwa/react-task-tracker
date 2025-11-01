@@ -5,7 +5,7 @@ function App() {
   return (
     <div className="App">
       <Header />
-      <p> fm Your one-stop solution for managing tasks efficiently.</p>
+
     </div>
   );
 }
